@@ -158,7 +158,7 @@ Add screenshots of:
 
 ## 👨‍💻 Author
 
-**Adarsh B M**
+**Adarsha B M**
 
 GitHub: https://github.com/adarshbm07
 
